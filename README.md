@@ -20,10 +20,10 @@ my-kaggle-agent/
 ## Requirements
 
 Before you begin, ensure you have:
+
 - **uv**: Python package manager (used for all dependency management in this project) - [Install](https://docs.astral.sh/uv/getting-started/installation/) ([add packages](https://docs.astral.sh/uv/concepts/dependencies/) with `uv add <package>`)
 - **agents-cli**: Agents CLI - Install with `uv tool install google-agents-cli`
 - **Google Cloud SDK**: For GCP services - [Install](https://cloud.google.com/sdk/docs/install)
-
 
 ## Quick Start
 
@@ -49,20 +49,20 @@ You can also use features from the [ADK](https://adk.dev/) CLI with `uv run adk`
 
 ## Commands
 
-| Command              | Description                                                                                 |
-| -------------------- | ------------------------------------------------------------------------------------------- |
-| `agents-cli install` | Install dependencies using uv                                                         |
-| `agents-cli playground` | Launch local development environment                                                  |
-| `agents-cli lint`    | Run code quality checks                                                               |
-| `agents-cli eval`    | Evaluate agent behavior (generate, grade, analyze, and more — see `agents-cli eval --help`) |
-| `uv run pytest tests/unit tests/integration` | Run unit and integration tests                                                        |
+| Command                                      | Description                                                                                 |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `agents-cli install`                         | Install dependencies using uv                                                               |
+| `agents-cli playground`                      | Launch local development environment                                                        |
+| `agents-cli lint`                            | Run code quality checks                                                                     |
+| `agents-cli eval`                            | Evaluate agent behavior (generate, grade, analyze, and more — see `agents-cli eval --help`) |
+| `uv run pytest tests/unit tests/integration` | Run unit and integration tests                                                              |
 
 ## 🛠️ Project Management
 
-| Command | What It Does |
-|---------|--------------|
-| `agents-cli scaffold enhance` | Add CI/CD pipelines and Terraform infrastructure |
-| `agents-cli infra cicd` | One-command setup of entire CI/CD pipeline + infrastructure |
+| Command                       | What It Does                                                   |
+| ----------------------------- | -------------------------------------------------------------- |
+| `agents-cli scaffold enhance` | Add CI/CD pipelines and Terraform infrastructure               |
+| `agents-cli infra cicd`       | One-command setup of entire CI/CD pipeline + infrastructure    |
 | `agents-cli scaffold upgrade` | Auto-upgrade to latest version while preserving customizations |
 
 ---
@@ -84,3 +84,23 @@ To set up your production infrastructure, run `agents-cli infra cicd`.
 ## Observability
 
 Built-in telemetry exports to Cloud Trace, BigQuery, and Cloud Logging.
+
+# Local Financial Agent with Custom Tool Orchestration
+
+A local AI Agent built using the Google Agent Development Kit (ADK) that orchestrates custom Python skills to analyze market indicators locally.
+
+## 📺 Live Demo & Execution Trace
+
+- **Watch the Walkthrough Video:** [(https://youtu.be/S-ZvT0xjrVc)]
+
+## 🛠️ Features & Tools
+
+- **Google ADK Integration:** Integrated with the local development tracing server.
+- **Custom RSI Tool (`calculate_stock_rsi`):** Evaluates equity tickers (like GOOGL) to instantly report technical indicators and market momentum states (Overbought/Oversold/Neutral).
+
+## 🚀 How to Run Locally
+
+1. **Set your API Key:**
+   ```bash
+   export GEMINI_API_KEY="YOUR_API_KEY"
+   ```
